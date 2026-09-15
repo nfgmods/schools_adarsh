@@ -41,7 +41,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg sm:text-xl text-slate-300 mb-10 max-w-2xl leading-relaxed"
             >
-              Technosphere Academy (TPS) provides a world-class international education that empowers students to discover their passion, develop critical skills, and become global leaders.
+              Xyz Academy (NFG) provides a world-class international education that empowers students to discover their passion, develop critical skills, and become global leaders.
             </motion.p>
             
             <motion.div
@@ -91,11 +91,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose TPS */}
+      {/* Why Choose NFG */}
       <section className="py-24 bg-slate-50">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Why Choose Technosphere Academy?</h2>
+            <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Why Choose Xyz Academy?</h2>
             <p className="mt-4 text-lg text-slate-600">
               We blend traditional values with modern methodology to create an environment where every student thrives.
             </p>
@@ -161,7 +161,7 @@ export default function Home() {
             Ready to shape your future?
           </h2>
           <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto">
-            Join the TPS family and give your child the foundation they need to succeed in a rapidly changing world.
+            Join the NFG family and give your child the foundation they need to succeed in a rapidly changing world.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

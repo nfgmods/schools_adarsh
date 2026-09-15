@@ -41,7 +41,7 @@ export default function Login() {
       <div className="sm:mx-auto sm:w-full sm:max-w-md">
         <Link to="/" className="flex justify-center items-center gap-2 mb-6">
           <BookOpen className="h-10 w-10 text-blue-600" />
-          <span className="text-3xl font-bold text-slate-900 tracking-tight">TPS</span>
+          <span className="text-3xl font-bold text-slate-900 tracking-tight">NFG</span>
         </Link>
         <h2 className="text-center text-3xl font-bold tracking-tight text-slate-900">
           Sign in to your account

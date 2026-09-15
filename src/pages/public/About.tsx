@@ -19,7 +19,7 @@ export default function About() {
             transition={{ duration: 0.5 }}
             className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6"
           >
-            About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">TPS</span>
+            About <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">NFG</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -27,7 +27,7 @@ export default function About() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto"
           >
-            Technosphere Academy is a premier educational institution committed to nurturing the leaders of tomorrow through holistic and innovative learning.
+            Xyz Academy is a premier educational institution committed to nurturing the leaders of tomorrow through holistic and innovative learning.
           </motion.p>
         </div>
       </section>
@@ -49,7 +49,7 @@ export default function About() {
                 Empowering minds to shape the future
               </h2>
               <p className="text-slate-600 leading-relaxed text-lg">
-                At Technosphere Academy (TPS), our mission is to provide a dynamic learning environment that fosters critical thinking, creativity, and character development. We strive to empower every student to achieve their highest academic and personal potential.
+                At Xyz Academy (NFG), our mission is to provide a dynamic learning environment that fosters critical thinking, creativity, and character development. We strive to empower every student to achieve their highest academic and personal potential.
               </p>
             </motion.div>
 
@@ -66,7 +66,7 @@ export default function About() {
                 A global benchmark in modern education
               </h2>
               <p className="text-slate-600 leading-relaxed text-lg">
-                We envision TPS as a globally recognized center of academic excellence where traditional values meet modern educational methodologies. We aim to produce socially responsible citizens who lead with integrity and innovation.
+                We envision NFG as a globally recognized center of academic excellence where traditional values meet modern educational methodologies. We aim to produce socially responsible citizens who lead with integrity and innovation.
               </p>
             </motion.div>
           </div>
@@ -83,7 +83,7 @@ export default function About() {
             <div className="relative z-10 max-w-3xl">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">Message from the Principal</h2>
               <blockquote className="text-lg lg:text-xl text-slate-700 leading-relaxed italic mb-8">
-                "Welcome to Technosphere Academy. Education is not just about academic excellence; it is about character building, instilling values, and preparing young minds for the real world. At TPS, we are dedicated to creating a safe, inclusive, and stimulating environment where every child feels valued and inspired to learn."
+                "Welcome to Xyz Academy. Education is not just about academic excellence; it is about character building, instilling values, and preparing young minds for the real world. At NFG, we are dedicated to creating a safe, inclusive, and stimulating environment where every child feels valued and inspired to learn."
               </blockquote>
               <div className="flex items-center gap-4">
                 <div className="h-16 w-16 rounded-full bg-slate-300 flex items-center justify-center overflow-hidden">
@@ -91,7 +91,7 @@ export default function About() {
                 </div>
                 <div>
                   <h4 className="text-lg font-bold text-slate-900">Dr. Rajesh Sharma</h4>
-                  <p className="text-slate-500">Principal, Technosphere Academy</p>
+                  <p className="text-slate-500">Principal, Xyz Academy</p>
                 </div>
               </div>
             </div>
@@ -149,7 +149,7 @@ export default function About() {
                     <MapPin className="h-6 w-6" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-lg">Technosphere Academy (TPS)</h4>
+                    <h4 className="font-semibold text-lg">Xyz Academy (NFG)</h4>
                     <p className="text-slate-400 mt-1">Noida Sec 93, Gejha SK2<br/>Uttar Pradesh, India</p>
                   </div>
                 </div>

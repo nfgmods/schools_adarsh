@@ -9,10 +9,10 @@ export default function Footer() {
           <div className="space-y-6">
             <div className="flex items-center gap-2">
               <BookOpen className="h-8 w-8 text-blue-500" />
-              <span className="text-xl font-bold text-white tracking-tight">TPS</span>
+              <span className="text-xl font-bold text-white tracking-tight">NFG</span>
             </div>
             <p className="text-sm leading-6">
-              "Learn Today, Lead Tomorrow." Technosphere Academy is committed to providing world-class education, fostering innovation, and building leaders of the future.
+              "Learn Today, Lead Tomorrow." Xyz Academy is committed to providing world-class education, fostering innovation, and building leaders of the future.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-slate-400 hover:text-white transition-colors">
@@ -75,8 +75,8 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Technosphere Academy. All rights reserved.</p>
-          <p className="mt-4 md:mt-0">Powered by TPS ERP System</p>
+          <p>&copy; {new Date().getFullYear()} Xyz Academy. All rights reserved.</p>
+          <p className="mt-4 md:mt-0">Powered by NFG ERP System</p>
         </div>
       </div>
     </footer>

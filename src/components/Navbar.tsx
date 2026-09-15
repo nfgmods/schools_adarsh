@@ -21,8 +21,8 @@ export default function Navbar() {
         <div className="flex items-center gap-2">
           <BookOpen className="h-8 w-8 text-blue-600" />
           <div className="flex flex-col">
-            <span className="text-xl font-bold leading-tight text-slate-900 tracking-tight">TPS</span>
-            <span className="text-xs font-medium text-slate-500 uppercase tracking-widest">Technosphere Academy</span>
+            <span className="text-xl font-bold leading-tight text-slate-900 tracking-tight">NFG</span>
+            <span className="text-xs font-medium text-slate-500 uppercase tracking-widest">Xyz Academy</span>
           </div>
         </div>
 
